@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --back-color:#fff;
+    --font-color: #fff;
+    --button-bg-color:#ffcc00;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: var(--back-color);
+}
+
+div {
+    padding: 10px;
+    background-color:var(--button-bg-color);
+    border-radius: 20px;
+    color: var(--font-color);
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+div i {
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+div i:last-of-type {
+    opacity: 0;
+}
+
